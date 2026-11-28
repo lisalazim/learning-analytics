@@ -1,0 +1,201 @@
+{
+ "r_active_mastered": 0.17,
+ "rushing": {
+  "False": {
+   "n": 87.0,
+   "acc": 0.603,
+   "mastered": 3.437,
+   "q": 924.069
+  },
+  "True": {
+   "n": 33.0,
+   "acc": 0.432,
+   "mastered": 0.394,
+   "q": 1170.182
+  }
+ },
+ "share_rushers": 0.275,
+ "skills": [
+  {
+   "skill": "Fractions: equivalence",
+   "q_med": 84.0,
+   "days_med": 3.0,
+   "n": 75,
+   "reached": 120,
+   "mastery_rate": 0.62
+  },
+  {
+   "skill": "Fractions: add/subtract",
+   "q_med": 211.5,
+   "days_med": 9.0,
+   "n": 44,
+   "reached": 75,
+   "mastery_rate": 0.59
+  },
+  {
+   "skill": "Fractions: multiply",
+   "q_med": 87.0,
+   "days_med": 3.0,
+   "n": 39,
+   "reached": 44,
+   "mastery_rate": 0.89
+  },
+  {
+   "skill": "Decimals: place value",
+   "q_med": 39.5,
+   "days_med": 2.0,
+   "n": 36,
+   "reached": 38,
+   "mastery_rate": 0.95
+  },
+  {
+   "skill": "Ratios & rates",
+   "q_med": 53.5,
+   "days_med": 2.0,
+   "n": 28,
+   "reached": 33,
+   "mastery_rate": 0.85
+  },
+  {
+   "skill": "Percent",
+   "q_med": 47.0,
+   "days_med": 2.0,
+   "n": 25,
+   "reached": 28,
+   "mastery_rate": 0.89
+  },
+  {
+   "skill": "Negative numbers",
+   "q_med": 45.0,
+   "days_med": 2.0,
+   "n": 24,
+   "reached": 25,
+   "mastery_rate": 0.96
+  },
+  {
+   "skill": "Expressions",
+   "q_med": 56.0,
+   "days_med": 2.0,
+   "n": 19,
+   "reached": 23,
+   "mastery_rate": 0.83
+  },
+  {
+   "skill": "One-step equations",
+   "q_med": 79.0,
+   "days_med": 3.0,
+   "n": 19,
+   "reached": 19,
+   "mastery_rate": 1.0
+  },
+  {
+   "skill": "Two-step equations",
+   "q_med": 282.0,
+   "days_med": 13.0,
+   "n": 3,
+   "reached": 18,
+   "mastery_rate": 0.17
+  }
+ ],
+ "r_idle_mastered_nonrushers": -0.16,
+ "idle": {
+  "<15%": {
+   "n": 32.0,
+   "mastered": 4.22
+  },
+  "15-25%": {
+   "n": 33.0,
+   "mastered": 3.21
+  },
+  ">25%": {
+   "n": 22.0,
+   "mastered": 2.64
+  }
+ },
+ "warning_n": 92,
+ "warning_reasons": {
+  "stuck": 59,
+  "rushing + stuck": 32,
+  "rushing": 1
+ },
+ "stuck_by_skill": {
+  "Fractions: add/subtract": 28,
+  "Fractions: equivalence": 16,
+  "Two-step equations": 9,
+  "Ratios & rates": 4,
+  "Percent": 1,
+  "Decimals: place value": 1
+ },
+ "warning_sample": [
+  {
+   "student_id": "S096",
+   "current_skill": "Fractions: multiply",
+   "days_on_current": 5,
+   "accuracy": 0.65,
+   "fast_rate": 0.3,
+   "reason": "rushing"
+  },
+  {
+   "student_id": "S078",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 40,
+   "accuracy": 0.27,
+   "fast_rate": 0.43,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S048",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 39,
+   "accuracy": 0.51,
+   "fast_rate": 0.32,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S071",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 39,
+   "accuracy": 0.18,
+   "fast_rate": 0.49,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S003",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 38,
+   "accuracy": 0.5,
+   "fast_rate": 0.3,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S008",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 38,
+   "accuracy": 0.27,
+   "fast_rate": 0.37,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S031",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 38,
+   "accuracy": 0.58,
+   "fast_rate": 0.33,
+   "reason": "rushing + stuck"
+  },
+  {
+   "student_id": "S005",
+   "current_skill": "Fractions: equivalence",
+   "days_on_current": 37,
+   "accuracy": 0.45,
+   "fast_rate": 0.29,
+   "reason": "rushing + stuck"
+  }
+ ],
+ "overall": {
+  "students": 120,
+  "sessions": 4419,
+  "median_mastered": 1.0,
+  "mean_acc": 0.556
+ }
+}
